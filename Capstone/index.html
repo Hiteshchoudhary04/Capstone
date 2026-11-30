@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyStudy | Student Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>MyStudy ✨</h1>
+    <p>Your study life, organised.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <h2>Welcome, Student! 👋</h2>
+      <p>Small steps today, big success tomorrow.</p>
+    </section>
+
+    <section class="card">
+      <h2>📚 My Study Tasks</h2>
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter a study task...">
+        <button onclick="addTask()">Add Task</button>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>⏱️ Focus Timer</h2>
+      <div id="timer">25:00</div>
+      <button onclick="startTimer()">Start</button>
+      <button onclick="resetTimer()">Reset</button>
+    </section>
+
+    <section class="card">
+      <h2>📝 Quick Notes</h2>
+      <textarea id="notes" placeholder="Write your notes here..."></textarea>
+      <button onclick="saveNotes()">Save Notes</button>
+      <p id="noteMessage"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by Students | MyStudy</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
